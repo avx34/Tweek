@@ -1,0 +1,621 @@
+/* ============================================
+   CSS 设计系统 - 全局变量与基础样式
+   ============================================ */
+
+:root {
+  /* ============================================
+     颜色系统
+     ============================================ */
+  
+  /* 颜色方案 */
+  --color-scheme: light;
+  
+  /* ----- 主色调 ----- */
+  --color-bg: #f6f3ef;
+  --color-bg-hover: #ebe6df;
+  --color-bg-active: #e0dbd5;
+  --color-panel: #ffffff;
+  --color-panel-hover: #faf9f7;
+  --color-panel-active: #f5f3ef;
+  --color-ink: #1f1a15;
+  --color-ink-hover: #2a231c;
+  --color-muted: #6a5d52;
+  --color-muted-hover: #5a4d42;
+  --color-accent: #e07a3f;
+  --color-accent-hover: #d66a2f;
+  --color-accent-light: #ef9b63;
+  --color-line: #e4dbd3;
+  --color-line-hover: #d4cbc3;
+  
+  /* ----- 功能色 ----- */
+  --color-success: #1a5d1a;
+  --color-success-bg: #e0f5e0;
+  --color-success-bg-hover: #d0ebd0;
+  --color-success-text: #1a5d1a;
+  --color-success-border: #c3e6c3;
+  
+  --color-warning: #8e6600;
+  --color-warning-bg: #fff6e0;
+  --color-warning-bg-hover: #fff0d0;
+  --color-warning-text: #8e6600;
+  --color-warning-border: #f0d080;
+  
+  --color-error: #e63946;
+  --color-error-bg: #fff5f5;
+  --color-error-bg-hover: #ffe8e8;
+  --color-error-text: #a61a1a;
+  --color-error-border: #f0c8c8;
+  
+  --color-info: #1e5ea8;
+  --color-info-bg: #e8f4ff;
+  --color-info-bg-hover: #d8e8f8;
+  --color-info-text: #1e5ea8;
+  --color-info-border: #c2d9f0;
+  
+  /* ----- 状态色 ----- */
+  /* 待办 */
+  --color-todo-bg: #e3e8ef;
+  --color-todo-bg-hover: #d3dce7;
+  --color-todo-text: #364152;
+  --color-todo-border: #c4cdd7;
+  
+  /* 进行中 */
+  --color-doing-bg: #fff6e0;
+  --color-doing-bg-hover: #fff0d0;
+  --color-doing-text: #8e6600;
+  --color-doing-border: #f0d080;
+  
+  /* 已完成 */
+  --color-done-bg: #e0f5e0;
+  --color-done-bg-hover: #d0ebd0;
+  --color-done-text: #1a5d1a;
+  --color-done-border: #c3e6c3;
+  
+  /* 阻塞 */
+  --color-blocked-bg: #ffe6e6;
+  --color-blocked-bg-hover: #ffd8d8;
+  --color-blocked-text: #a61a1a;
+  --color-blocked-border: #f0c8c8;
+  
+  /* ----- 按钮颜色 ----- */
+  --color-btn-primary: #98c170;
+  --color-btn-primary-hover: #a8d180;
+  --color-btn-primary-active: #88b160;
+  --color-btn-primary-text: #2a190e;
+  --color-btn-primary-border: #88b160;
+  
+  --color-btn-secondary: #f5f0eb;
+  --color-btn-secondary-hover: #ebe6df;
+  --color-btn-secondary-active: #e0dbd5;
+  --color-btn-secondary-text: #1f1a15;
+  --color-btn-secondary-border: #e4dbd3;
+  
+  --color-btn-danger: #e63946;
+  --color-btn-danger-hover: #f04957;
+  --color-btn-danger-active: #d62936;
+  --color-btn-danger-text: #ffffff;
+  --color-btn-danger-border: #c44545;
+  
+  --color-btn-text: transparent;
+  --color-btn-text-hover: #f5f0eb;
+  --color-btn-text-active: #e4dbd3;
+  --color-btn-text-muted: #6a5d52;
+  
+  /* ============================================
+     间距系统
+     ============================================ */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --space-4xl: 64px;
+  
+  /* ============================================
+     字体系统
+     ============================================ */
+  --font-family: "Iowan Old Style", "Georgia", "Times New Roman", serif;
+  --font-family-mono: "SF Mono", "Monaco", "Inconsolata", "Fira Code", monospace;
+  
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 36px;
+  
+  --font-line-height-tight: 1.25;
+  --font-line-height-base: 1.5;
+  --font-line-height-relaxed: 1.75;
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  --font-letter-spacing-tight: -0.02em;
+  --font-letter-spacing-base: 0;
+  --font-letter-spacing-wide: 0.02em;
+  --font-letter-spacing-wider: 0.04em;
+  --font-letter-spacing-widest: 0.18em;
+  
+  /* ============================================
+     边框和圆角
+     ============================================ */
+  --border-width: 1px;
+  --border-width-md: 2px;
+  --border-width-lg: 3px;
+  
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 999px;
+  
+  /* ============================================
+     阴影系统
+     ============================================ */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 0 rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.15);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.04);
+  
+  /* ============================================
+     过渡动画
+     ============================================ */
+  --transition-duration-instant: 0ms;
+  --transition-duration-fast: 150ms;
+  --transition-duration-base: 200ms;
+  --transition-duration-slow: 300ms;
+  --transition-duration-slower: 500ms;
+  
+  --transition-timing-ease: ease;
+  --transition-timing-ease-in: ease-in;
+  --transition-timing-ease-out: ease-out;
+  --transition-timing-ease-in-out: ease-in-out;
+  --transition-timing-linear: linear;
+  
+  --transition-fast: var(--transition-duration-fast) var(--transition-timing-ease);
+  --transition-base: var(--transition-duration-base) var(--transition-timing-ease);
+  --transition-slow: var(--transition-duration-slow) var(--transition-timing-ease);
+  
+  /* ============================================
+     布局
+     ============================================ */
+  --sidebar-width: 220px;
+  --header-height: 60px;
+  --content-max-width: 1200px;
+  
+  /* ============================================
+     Z-Index 层级
+     ============================================ */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal-backdrop: 500;
+  --z-modal: 600;
+  --z-popover: 700;
+  --z-tooltip: 800;
+}
+
+/* ============================================
+   基础重置样式
+   ============================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h1 { font-size: var(--font-size-2xl); }
+h2 { font-size: var(--font-size-xl); }
+h3 { font-size: var(--font-size-lg); }
+
+p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================
+   通用工具类
+   ============================================ */
+
+/* 文本 */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.text-muted { color: var(--color-muted); }
+.text-accent { color: var(--color-accent); }
+.text-sm { font-size: var(--font-size-sm); }
+.text-xs { font-size: var(--font-size-xs); }
+.text-lg { font-size: var(--font-size-lg); }
+.text-bold { font-weight: 600; }
+.text-uppercase { text-transform: uppercase; }
+.text-break { word-break: break-all; }
+
+/* 布局 */
+.full-width { width: 100%; }
+.full-height { height: 100%; }
+.min-height { min-height: 100vh; }
+
+/* Flexbox */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+.flex-1 { flex: 1; }
+.flex-shrink-0 { flex-shrink: 0; }
+
+/* Grid */
+.grid { display: grid; }
+.grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-auto-fit { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+/* 间距 */
+.gap-xs { gap: var(--space-xs); }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+.gap-xl { gap: var(--space-xl); }
+
+.m-0 { margin: 0; }
+.mt-sm { margin-top: var(--space-sm); }
+.mt-md { margin-top: var(--space-md); }
+.mt-lg { margin-top: var(--space-lg); }
+.mt-xl { margin-top: var(--space-xl); }
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xl { margin-bottom: var(--space-xl); }
+
+.p-0 { padding: 0; }
+.p-sm { padding: var(--space-sm); }
+.p-md { padding: var(--space-md); }
+.p-lg { padding: var(--space-lg); }
+.p-xl { padding: var(--space-xl); }
+
+/* 边框 */
+.border { border: 1px solid var(--color-line); }
+.border-t { border-top: 1px solid var(--color-line); }
+.border-b { border-bottom: 1px solid var(--color-line); }
+.border-r { border-right: 1px solid var(--color-line); }
+.border-l { border-left: 1px solid var(--color-line); }
+.rounded { border-radius: var(--radius-md); }
+.rounded-lg { border-radius: var(--radius-lg); }
+.rounded-xl { border-radius: var(--radius-xl); }
+.rounded-full { border-radius: var(--radius-full); }
+
+/* 背景 */
+.bg-panel { background: var(--color-panel); }
+.bg-bg { background: var(--color-bg); }
+.bg-transparent { background: transparent; }
+
+/* 阴影 */
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow-md { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+
+/* 溢出 */
+.overflow-hidden { overflow: hidden; }
+.overflow-auto { overflow: auto; }
+.overflow-y-auto { overflow-y: auto; }
+
+/* 定位 */
+.relative { position: relative; }
+.absolute { position: absolute; }
+.fixed { position: fixed; }
+.sticky { position: sticky; }
+
+/* 指针 */
+.cursor-pointer { cursor: pointer; }
+.cursor-not-allowed { cursor: not-allowed; }
+
+/* 透明度 */
+.opacity-50 { opacity: 0.5; }
+.opacity-75 { opacity: 0.75; }
+
+/* 过渡 */
+.transition { transition: all var(--transition-base); }
+.transition-fast { transition: all var(--transition-fast); }
+.transition-slow { transition: all var(--transition-slow); }
+
+/* 列表 */
+.list-none {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* 禁用选择 */
+.select-none {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
+
+/* ============================================
+   响应式断点
+   ============================================ */
+
+@media (max-width: 900px) {
+  .hide-mobile { display: none !important; }
+}
+
+@media (min-width: 901px) {
+  .hide-desktop { display: none !important; }
+}
+
+/* ============================================
+   打字机动画效果
+   ============================================ */
+
+.typewriter {
+  display: inline;
+  white-space: pre-wrap;
+}
+
+.typewriter-cursor {
+  display: inline-block;
+  animation: blink 1s infinite;
+  font-weight: 100;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* 交错动画容器 */
+.staggered-animation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.staggered-item {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.staggered-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 淡入动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+/* 逐字显示动画 */
+.char-by-char {
+  display: inline-block;
+  opacity: 0;
+  animation: charReveal 0.05s ease forwards;
+}
+
+@keyframes charReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 页面加载时的入场动画 */
+.page-enter {
+  animation: pageEnter 0.5s ease-out;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 卡片入场动画 */
+.card-enter {
+  opacity: 0;
+  transform: translateY(15px);
+  animation: cardEnter 0.4s ease-out forwards;
+}
+
+@keyframes cardEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================
+   文字灼烧动画效果
+   ============================================ */
+
+.burn-char {
+  display: inline-block;
+  animation: burnIn 0.6s ease-out forwards;
+  /* 初始高亮颜色（火焰橙红色） */
+  color: #ff4500;
+  text-shadow: 
+    0 0 5px #ff4500,
+    0 0 10px #ff4500,
+    0 0 20px #ff6600,
+    0 0 30px #ff4500;
+}
+
+@keyframes burnIn {
+  0% {
+    color: #ff4500;
+    text-shadow: 
+      0 0 5px #ff4500,
+      0 0 10px #ff4500,
+      0 0 20px #ff6600,
+      0 0 30px #ff4500,
+      0 0 40px #ff2200;
+    transform: scale(1.1);
+  }
+  30% {
+    color: #ff6600;
+    text-shadow: 
+      0 0 3px #ff4500,
+      0 0 8px #ff6600,
+      0 0 15px #ff4500;
+    transform: scale(1.05);
+  }
+  100% {
+    color: var(--color-ink);
+    text-shadow: none;
+    transform: scale(1);
+  }
+}
+
+/* 灼烧效果 - 金色版本 */
+.burn-char-gold {
+  display: inline-block;
+  animation: burnInGold 0.6s ease-out forwards;
+  color: #ffd700;
+  text-shadow: 
+    0 0 5px #ffd700,
+    0 0 10px #ffa500,
+    0 0 20px #ffd700;
+}
+
+@keyframes burnInGold {
+  0% {
+    color: #ffd700;
+    text-shadow: 
+      0 0 5px #ffd700,
+      0 0 10px #ffa500,
+      0 0 20px #ffd700,
+      0 0 30px #ff8c00;
+    transform: scale(1.1);
+  }
+  30% {
+    color: #ffb700;
+    text-shadow: 
+      0 0 3px #ffd700,
+      0 0 8px #ffa500;
+    transform: scale(1.05);
+  }
+  100% {
+    color: var(--color-ink);
+    text-shadow: none;
+    transform: scale(1);
+  }
+}
+
+/* 灼烧效果 - 冷却烟雾（带微弱余晖） */
+.burn-char-cool {
+  display: inline-block;
+  animation: burnInCool 0.8s ease-out forwards;
+  color: #ff6347;
+  text-shadow: 0 0 8px rgba(255, 99, 71, 0.8);
+}
+
+@keyframes burnInCool {
+  0% {
+    color: #ff4500;
+    text-shadow: 
+      0 0 8px #ff4500,
+      0 0 16px #ff4500;
+  }
+  50% {
+    color: #ff6347;
+    text-shadow: 0 0 4px rgba(255, 99, 71, 0.5);
+  }
+  100% {
+    color: var(--color-ink);
+    text-shadow: none;
+  }
+}

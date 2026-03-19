@@ -1,0 +1,30 @@
+/* Card 组件样式 */
+
+.card {
+  background: var(--color-panel);
+  border: var(--border-width) solid var(--color-line);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  background: var(--color-panel-hover);
+  border-color: var(--color-accent);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.clickable:active {
+  background: var(--color-panel-active);
+  transform: translateY(0);
+}

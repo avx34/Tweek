@@ -1,0 +1,89 @@
+/* ============================================
+   页面布局样式
+   ============================================ */
+
+/* 页面容器 - 侧边栏 + 主内容区 */
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* 侧边栏 */
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background: var(--color-panel);
+  border-right: var(--border-width) solid var(--color-line);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-lg);
+  overflow-y: auto;
+}
+
+/* 品牌/Logo */
+.brand {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  letter-spacing: var(--font-letter-spacing-widest);
+  padding: var(--space-md) 0;
+  margin-bottom: var(--space-lg);
+}
+
+/* 导航菜单 */
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  flex: 1;
+}
+
+.nav a {
+  display: block;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  color: var(--color-ink);
+  font-weight: var(--font-weight-medium);
+  transition: all var(--transition-fast);
+}
+
+.nav a:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-accent);
+}
+
+.nav a.active {
+  background: var(--color-accent);
+  color: white;
+}
+
+/* 主内容区 */
+.main {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  padding: var(--space-xl);
+  background: var(--color-bg);
+  min-height: 100vh;
+}
+
+/* 响应式 - 移动端隐藏侧边栏 */
+@media (max-width: 900px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform var(--transition-base);
+    z-index: var(--z-sticky);
+  }
+  
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  
+  .main {
+    margin-left: 0;
+    padding: var(--space-lg);
+  }
+}
